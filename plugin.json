@@ -1,0 +1,91 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cpa-quota",
+  "version": "1.0.0",
+  "description": "在 Kettu 的「用量 › 套餐额度」中显示 CLIProxyAPI（CPA）各 Codex 账号的 5 小时与每周剩余额度。数据来自 CPA 管理接口，只读。",
+  "author": {
+    "name": "DeH40",
+    "url": "https://github.com/DeH40"
+  },
+  "homepage": "https://github.com/DeH40/kettu-cpa-quota",
+  "repository": "https://github.com/DeH40/kettu-cpa-quota",
+  "license": "MIT",
+  "keywords": [
+    "kettu",
+    "kettu-plugin",
+    "cliproxyapi",
+    "cpa",
+    "cpamp",
+    "codex",
+    "quota"
+  ],
+  "category": "integration",
+  "extensions": {
+    "sh.kettu": {
+      "format": 1,
+      "kettu": ">=0.1.98",
+      "title": {
+        "en": "CPA Quota",
+        "zh-CN": "CPA 余量"
+      },
+      "description": {
+        "en": "Show remaining Codex quota for every account in your CLIProxyAPI (CPA) pool.",
+        "zh-CN": "显示 CLIProxyAPI（CPA）账号池中每个 Codex 账号的剩余额度。"
+      },
+      "script": "./sh.kettu/main.js",
+      "api": 1,
+      "permissions": [
+        "network.custom"
+      ],
+      "quotaSource": {
+        "id": "cpa",
+        "title": {
+          "en": "CPA · CLIProxyAPI",
+          "zh-CN": "CPA · CLIProxyAPI"
+        },
+        "minRefreshSeconds": 60
+      },
+      "settings": [
+        {
+          "key": "base_url",
+          "type": "url",
+          "required": true,
+          "title": {
+            "en": "CPA address",
+            "zh-CN": "CPA 地址"
+          },
+          "description": {
+            "en": "Base URL of your CPA / CPA Manager Plus site, e.g. https://cpa.example.com",
+            "zh-CN": "你的 CPA / CPA Manager Plus 站点地址，例如 https://cpa.example.com"
+          }
+        },
+        {
+          "key": "admin_key",
+          "type": "secret",
+          "required": true,
+          "title": {
+            "en": "CPAMP admin key",
+            "zh-CN": "CPAMP 管理员密钥"
+          },
+          "description": {
+            "en": "Admin key of CPA Manager Plus. It is stored in Kettu's keychain and only sent to the CPA address above.",
+            "zh-CN": "CPA Manager Plus 的管理员密钥。保存在 Kettu 密钥串中，只会发送到上面的 CPA 地址。"
+          }
+        },
+        {
+          "key": "include_disabled",
+          "type": "boolean",
+          "default": false,
+          "title": {
+            "en": "Show disabled accounts",
+            "zh-CN": "显示已停用的账号"
+          },
+          "description": {
+            "en": "Off by default. Disabled accounts are skipped.",
+            "zh-CN": "默认关闭；已停用的账号会被跳过。"
+          }
+        }
+      ]
+    }
+  }
+}

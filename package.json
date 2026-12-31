@@ -1,0 +1,11 @@
+{
+  "name": "kettu-cpa-quota",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kettu quota-source plugin for CLIProxyAPI (CPA) Codex quota.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
