@@ -25,9 +25,13 @@ The key needed here is the **CPA Manager Plus admin key** (`cpamp_admin_key`), n
 
 ## Install
 
-1. Clone this repository or download `kettu-cpa-quota.zip` from Releases.
-2. In Kettu open **Marketplace → Installed → Add → Folder or file**.
-3. Pick the `kettu-cpa-quota` folder (preferred) or the zip, select **CPA Quota**, and install.
+1. Get the source: clone this repository, or use **Code → Download ZIP** on GitHub (source archives are also available under [Releases](https://github.com/DeH40/kettu-cpa-quota/releases)).
+2. If you downloaded an archive, extract it first.
+3. In Kettu open **Marketplace → Installed → Add → Folder or file**.
+4. Pick the `kettu-cpa-quota` folder that contains `plugin.json`.
+5. Select **CPA Quota** and install.
+
+> Kettu 0.2.1 has incomplete support for importing plugin `.zip` files; selecting the extracted folder is recommended.
 
 ## Configure
 

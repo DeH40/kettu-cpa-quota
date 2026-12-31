@@ -26,23 +26,18 @@
 
 ## 安装
 
-### 方式一：本地文件夹（推荐开发/自用）
-
-1. 克隆仓库：
+1. 获取源码：克隆仓库，或在 GitHub 页面点击 **Code → Download ZIP**（也可以从 [Releases](https://github.com/DeH40/kettu-cpa-quota/releases) 下载对应版本的源码压缩包）。
 
    ```bash
    git clone https://github.com/DeH40/kettu-cpa-quota.git
    ```
 
-2. 打开 Kettu → **市场** → **已安装** → **＋ 添加** → **文件夹或文件**。
-3. 选择 `kettu-cpa-quota` 文件夹（或 Release 里的 zip）。
-4. 在安装确认页勾选 **CPA Quota** 并安装。
+2. 如果下载的是压缩包，先解压。
+3. 打开 Kettu → **市场** → **已安装** → **＋ 添加** → **文件夹或文件**。
+4. 选择包含 `plugin.json` 的 `kettu-cpa-quota` 文件夹。
+5. 在安装确认页勾选 **CPA Quota** 并安装。
 
-> 某些 Kettu 版本对 `.zip` 本地导入支持不完整；如果提示“不是文件夹”，请改选解压后的文件夹。
-
-### 方式二：Release 包
-
-从 [Releases](https://github.com/DeH40/kettu-cpa-quota/releases) 下载 `kettu-cpa-quota.zip`，在「市场 → 已安装 → 添加 → 文件夹或文件」里选择该 zip。
+> Kettu 0.2.1 的本地 `.zip` 插件导入支持不完整，建议解压后选择文件夹。
 
 ## 配置
 
