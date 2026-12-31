@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "name": "CPA Quota",
+  "description": "Show Codex quota for a CLIProxyAPI (CPA) pool.",
+  "tags": [
+    "cliproxyapi",
+    "cpa",
+    "codex",
+    "quota"
+  ],
+  "locales": {
+    "zh-CN": {
+      "name": "CPA 余量",
+      "description": "显示 CLIProxyAPI（CPA）账号池的 Codex 余量。"
+    }
+  }
+}
